@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Student Projects Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="gallery-wrap">
+    <div class="gallery-header">
+      <div>
+        <h1>Student Projects Showcase</h1>
+        <p>Click any image to view details. Responsive grid for all devices.</p>
+      </div>
+      <div aria-hidden="true" style="font-size:0.9rem;color:rgba(0,0,0,0.5)">
+        Total: <span id="count">0</span>
+      </div>
+    </div>
+
+    <div class="grid" id="gallery" aria-live="polite">
+      <!-- Cards injected by JS -->
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal" id="modal" role="dialog" aria-modal="true">
+    <div class="modal-inner" role="document">
+      <div class="modal-media" id="modalMedia">
+        <button class="nav-btn nav-left" id="prevBtn">◀</button>
+        <img id="modalImg" alt="" />
+        <button class="nav-btn nav-right" id="nextBtn">▶</button>
+      </div>
+
+      <div class="modal-side">
+        <div class="close-row">
+          <div>
+            <strong id="modalTitle">Project title</strong>
+            <span id="modalAuthor"></span>
+          </div>
+          <button class="close-btn" id="closeModal">✕</button>
+        </div>
+
+        <div style="padding:12px 4px">
+          <p id="modalDesc"></p>
+
+          <div class="meta-row">
+            <div>Category: <strong id="modalCategory"></strong></div>
+            <div>Year: <strong id="modalYear"></strong></div>
+            <div id="modalTags"></div>
+          </div>
+
+          <div style="margin-top:14px">
+            <a id="modalSource" href="#" target="_blank">View project page →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
